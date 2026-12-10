@@ -3,6 +3,6 @@ Developed an interactive and dynamic Excel Dashboard to transform raw data into 
 <br>
 
 
-**Superstore sales excel dashboard**
+Superstore sales excel dashboard
 <Img src="https://github.com/Rajlaxmi-24/Excel-Dashboard/blob/main/Sales%20Dashboard%20Image.jpg" alt="Image Description" width="600">
 
