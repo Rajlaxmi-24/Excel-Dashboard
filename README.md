@@ -1,0 +1,2 @@
+# Excel-Dashboard
+Developed an interactive and dynamic Excel Dashboard to transform raw data into meaningful business insights. The dashboard leverages advanced Excel features such as Pivot Tables, Pivot Charts, Slicers, Conditional Formatting, Data Validation, Power Query, and Formulas to provide a comprehensive view of key performance metrics.
